@@ -1,0 +1,7 @@
+.venv/
+.idea/
+.idea_backup/
+.git/
+__pycache__/
+*.pyc
+logs.jsonl
